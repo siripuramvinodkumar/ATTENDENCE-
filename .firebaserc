@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "attendence-fa6fc",
+    "firebase use --add": "svk-fd211"
+  },
+  "targets": {},
+  "etags": {}
+}
